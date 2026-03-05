@@ -1,6 +1,8 @@
 /* hello.c */
 #include <stdio.h>
-int func(){
+int func(const char *str, char c){
+	int count = 0;
+	
 	return 0;
 }
 void main (void)
